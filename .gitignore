@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+outputs/*
+!outputs/.gitkeep
+*.png
+.idea/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
